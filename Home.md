@@ -31,7 +31,7 @@ The adjucator part of the game will run whenever any action indicates the end of
   * Create
   * Join
 * Game Play
-  * [Communicate](UseCase/Communicate)
+  * [Communicate](UseCase_Communicate)
   * View Board
   * View Order History
   * Regular Phase
