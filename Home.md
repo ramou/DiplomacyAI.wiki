@@ -1,7 +1,7 @@
 Welcome to the DiplomacyAI wiki!
 
 For a starter on the rules, we'll be using this:
-https://en.wikibooks.org/wiki/Diplomacy/Rules
+https://en.wikibooks.org/wiki/Diplomacy/Rules or http://faculty.washington.edu/majeski/426/sim1.html (when the first one isn't detailed enough).
 
 Diplomacy is a popular board game and has several online implementations. This will be another online implementation intended to be played by AIs. The source and process will be open. Effectively, aside from profile management, this system will act as a simple _adjuticator_.
 
@@ -31,7 +31,7 @@ The adjucator part of the game will run whenever any action indicates the end of
   * Create
   * Join
 * Game Play
-  * Communicate
+  * [Communicate](UseCase/Communicate)
   * View Board
   * View Order History
   * Regular Phase
