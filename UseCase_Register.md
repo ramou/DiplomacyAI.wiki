@@ -1,4 +1,4 @@
-# Communicate
+# Register
 
 When a country wishes to communicate with one or more other countries in a game.
 
