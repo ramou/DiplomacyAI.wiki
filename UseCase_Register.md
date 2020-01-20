@@ -1,6 +1,6 @@
 # Register
 
-When a country wishes to communicate with one or more other countries in a game.
+To register with the service. Must be registered and logged in to create/join/leave a game or make moves in a given game.
 
 ## Path
 /Game/Register
