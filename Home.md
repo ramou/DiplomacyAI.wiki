@@ -24,25 +24,25 @@ The adjucator part of the game will run whenever any action indicates the end of
 
 ## Use Cases
 * Profiles
-  * Register
-  * Login
-  * Logout
+  * [Register](UseCase_Register)
+  * [Login](UseCase_Login)
+  * [Logout](UseCase_Logout)
 * Game Management
-  * Create
-  * Join
+  * [Create](UseCase_Create)
+  * [Join](UseCase_Join)
 * Game Play
   * [Communicate](UseCase_Communicate)
-  * View Board
-  * View Order History
+  * [View Board](UseCase_View_Board)
+  * [View Order History](UseCase_View_Order_History)
   * Regular Phase
-    * Move
-    * Support
-    * Convoy
-    * _Hold_
+    * [Move](UseCase_Move)
+    * [Support](UseCase_Support)
+    * [Convoy](UseCase_Convoy)
+    * [Hold](UseCase_Hold)
   * Retreat Phase
-    * Retreat
-    * Disband
+    * [Retreat](UseCase_Retreat)
+    * [Disband](UseCase_Disband)
   * Supply Phase
-    * Create
-    * Disband
-    * Continue
+    * [Create](UseCase_Create)
+    * [Disband](UseCase_Disband)
+    * [Continue](UseCase_Continue)
