@@ -1,4 +1,4 @@
-# Move
+# Move or Attack (or Hold)
 
 Move or attack a unit. Moving a unit to its own position is a hold. The unit in the source province must belong to the current player.
 
