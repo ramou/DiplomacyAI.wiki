@@ -1,6 +1,6 @@
-# TITLE
+# Login
 
-Login
+Login to the service.
 
 ## Path
 /Game/Login
