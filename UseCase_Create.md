@@ -1,6 +1,6 @@
-# TITLE
+# Create Game
 
-DESCRIPTION
+Create a new game.
 
 ## Path
 /Game/Create
