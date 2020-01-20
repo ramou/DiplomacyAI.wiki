@@ -16,4 +16,4 @@ POST
  * message - the message to be sent to those countries.
 
 ## returns
- * success or failure
+ * [Message](JSON_Message) or [Failure](JSON_Failure)
