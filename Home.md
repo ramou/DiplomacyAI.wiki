@@ -39,7 +39,7 @@ The adjucator part of the game will run whenever any action indicates the end of
     * [Move](UseCase_Move)
     * [Support](UseCase_Support)
     * [Convoy](UseCase_Convoy)
-    * [Hold](UseCase_Hold)
+    * [_Hold_](UseCase_Move)
   * Retreat Phase
     * [Retreat](UseCase_Retreat)
     * [Disband](UseCase_Disband)
