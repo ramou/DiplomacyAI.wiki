@@ -44,6 +44,6 @@ The adjucator part of the game will run whenever any action indicates the end of
     * [Retreat](UseCase_Retreat)
     * [Disband](UseCase_Disband)
   * Supply Phase
-    * [Create](UseCase_Create)
+    * [Deploy](UseCase_Deploy)
     * [Disband](UseCase_Disband)
     * [Continue](UseCase_Continue)
