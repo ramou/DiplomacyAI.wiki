@@ -12,6 +12,8 @@ https://webdiplomacy.net/
 
 We will use a map based on:
 https://github.com/BadIdeaFactory/overengineered-diplomacy/blob/master/public/data/maps/base.json
+a more readily usable SVG version is here:
+(Martin Ansal CC-SA) https://upload.wikimedia.org/wikipedia/commons/a/a3/Diplomacy.svg
 
 But I'll reformat it away from the current format to a simpler indexed "adjacent edge" graph format with two edge lists. I want to discourage using json as an internal format, though it'll be the main communication format. Further, the linked format suggests one graph with three types of nodes and two types of edges. My format just defines two simpler graphs at the same time, and I think this is easier.[/BadIdeaFactory/overengineered-diplomacy](/BadIdeaFactory/overengineered-diplomacy) also showed me geojson which gives a clear idea how we might more readily make a human interface.
 
