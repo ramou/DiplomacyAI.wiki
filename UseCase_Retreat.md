@@ -10,8 +10,8 @@ POST
 
 ## in-url-params
  * the id of the game
- * the `retreat source`
- * the `retreat target`
+ * the `source province`
+ * the `target province`
 
 ## returns
  * [Success](JSON_Success) or [Failure](JSON_Failure)
